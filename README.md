@@ -1,7 +1,7 @@
 # Lewie Jackson
 
 Self-taught developer building **Lujax** - an open source GitHub tooling
-ecosystem - alongside an incoming SDE apprenticeship at Amazon UK, studying
+ecosystem - alongside an SDE apprenticeship at Amazon UK, studying
 Digital and Technology Solutions at Queen Mary University of London.
 
 ## Currently building
