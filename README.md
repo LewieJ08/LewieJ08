@@ -8,4 +8,4 @@
 
 ## GitHub Stats
 
-![Lewie's GitHub stats](https://github-readme-stats.vercel.app/api?username=LewieJ08&show_icons=true&include_all_commits=true&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=LewieJ08&show_icons=true&include_all_commits=true&count_private=true&show=reviews&custom_title=GitHub%20Stats)
